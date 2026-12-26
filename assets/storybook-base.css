@@ -1,0 +1,51 @@
+/* Storybook Classroom V6: shared, accessible visual system.
+   Loaded AFTER styles.css and hub.css; existing business logic is unchanged. */
+body.storybook-app {
+  --ink:#332b4b; --muted:#776b73; --green:#118d82; --leaf:#138b74;
+  --mint:#ddf5dd; --yellow:#fff2b3; --pink:#ffe0e8; --outline:#ecd9bf;
+  --shadow:0 14px 38px rgba(121,78,56,.13); --radius:24px;
+  font-family:"Trebuchet MS","Segoe UI",Tahoma,Arial,sans-serif;
+  color:var(--ink);background-color:#fff9ef;
+  background-image:radial-gradient(circle at 14% 14%,rgba(255,219,132,.29),transparent 29%),radial-gradient(circle at 86% 12%,rgba(250,187,207,.28),transparent 34%),repeating-linear-gradient(0deg,transparent 0 39px,rgba(174,126,88,.022) 40px);
+  overflow-x:clip;
+}
+.storybook-app .container{width:min(1240px,calc(100% - 48px));margin-inline:auto}
+.storybook-app a{color:inherit}
+.storybook-app :focus-visible{outline:3px solid #ff9d37;outline-offset:3px}
+.storybook-app .site-header{position:sticky;top:0;background:rgba(255,248,232,.96);backdrop-filter:blur(16px);border-bottom:2px solid #edcf9d;box-shadow:0 6px 24px #7f5c3219;z-index:30}
+.storybook-app .header-inner{direction:ltr;min-height:83px;gap:12px;display:flex;justify-content:space-between;align-items:center}
+.storybook-app .brand{direction:ltr;gap:9px;white-space:nowrap;text-decoration:none}
+.storybook-app .brand-mark{width:56px;height:56px;border-radius:17px;display:grid;place-items:center;font-size:34px;transform:rotate(-8deg);background:linear-gradient(165deg,#fffefb,#fff0bf);border:2px solid #f0bd67;box-shadow:0 5px 0 #c78b42,0 9px 17px #ac6e4050}
+.storybook-app .brand-copy{display:grid;gap:0;line-height:1.1}
+.storybook-app .brand-copy strong{font-family:"Trebuchet MS","Arial Rounded MT Bold",Arial,sans-serif;font-size:21px;color:#254473;font-weight:900;letter-spacing:-.75px;text-shadow:0 1px 0 #fff}
+.storybook-app .brand-copy strong span{color:#e74e63}
+.storybook-app .brand-copy small{color:#876445;font-size:11px;font-weight:800;text-align:center;line-height:1.5}
+.storybook-app .header-nav{display:flex;align-items:center;gap:5px;direction:rtl;min-width:0}
+.storybook-app .header-nav a{font-size:13px;font-weight:900;color:#4b3c51;padding:10px 15px;border-radius:999px;border:2px solid transparent;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;white-space:nowrap;transition:transform .18s,background .18s}
+.storybook-app .header-nav a:hover{background:#fff1cf;transform:translateY(-1px)}
+.storybook-app .header-nav .nav-current{color:#fff;background:linear-gradient(135deg,#13b6ae,#08837a);box-shadow:0 4px 0 #09695f;border-color:#fff8ee}
+.storybook-app .admin-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap;flex:none;color:#3a3976;font-weight:900;font-size:12px;background:#fff8fb;border:2px solid #e6cdeb;border-radius:999px;padding:10px 15px;box-shadow:0 4px 0 #d0afd9;text-decoration:none;min-height:41px}
+.storybook-app .admin-link:hover{background:#faeafc}
+.storybook-app .btn{border-radius:18px;font-weight:900;box-shadow:0 4px 0 #00000017;transition:transform .18s,box-shadow .18s}
+.storybook-app .btn:hover{transform:translateY(-2px)}
+.storybook-app .btn:active{transform:translateY(1px);box-shadow:none}
+.storybook-app .btn-primary{background:linear-gradient(135deg,#ff716e,#e94270);border:2px solid #fff4d8;color:#fff;box-shadow:0 5px 0 #aa4361,0 10px 15px #d7647830}
+.storybook-app .btn-outline{background:#fffdf7;border:2px solid #e6bb89;color:#583b64}
+.storybook-app .site-footer{border-top:3px solid #ecc58e;background:linear-gradient(120deg,#fff1d5,#fff9ec)}
+.storybook-app .footer-inner{color:#695769;font-size:12px;padding-block:30px}
+.storybook-app .footer-inner strong{color:#6c386a}
+.storybook-app .skip-link:focus{background:#ffebaf;color:#372949}
+@media(max-width:920px){.storybook-app .header-inner{gap:6px}.storybook-app .header-nav a{padding:9px 10px;font-size:12px}.storybook-app .brand-copy strong{font-size:17px}.storybook-app .brand-mark{width:47px;height:47px;font-size:28px}.storybook-app .admin-link{padding:8px 10px;font-size:11px}}
+@media(max-width:700px){
+  .storybook-app .container{width:min(100% - 24px,1240px)}
+  .storybook-app .site-header{position:relative}
+  .storybook-app .header-inner{flex-wrap:wrap;min-height:0;padding-block:12px 9px;row-gap:13px}
+  .storybook-app .header-nav{display:flex;order:3;width:100%;justify-content:center;overflow-x:auto;padding:3px 0 6px}
+  .storybook-app .header-nav a{flex:1;min-width:0;font-size:11px;padding:9px 7px}
+  .storybook-app .brand-copy strong{font-size:17px}.storybook-app .brand-copy small{font-size:9px}
+  .storybook-app .brand-mark{width:42px;height:42px;font-size:23px}
+  .storybook-app .admin-link{font-size:11px;min-height:36px;padding:7px 9px}
+  .storybook-app .footer-inner{text-align:center;justify-content:center}
+}
+@media(max-width:360px){.storybook-app .header-nav a{font-size:10px;gap:2px;padding:8px 3px}.storybook-app .brand-copy strong{font-size:15px}.storybook-app .admin-link{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.storybook-app *, .storybook-app *::before,.storybook-app *::after{transition:none!important;animation:none!important}}

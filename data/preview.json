@@ -1,0 +1,651 @@
+{
+  "title": "Helping the Community",
+  "passage_en": "Adam and Amira talk about helping their community. Adam cleans trash from the streets with his friends. He also plants trees in the park and feeds dogs and cats. Adam's sister helps her neighbors and volunteers at the community park. Amira collects clothes and gives them to people who need them.",
+  "passage_ar": "يتحدث آدم وأميرة عن مساعدة مجتمعهما. ينظف آدم القمامة من الشوارع مع أصدقائه، ويزرع أشجارًا في الحديقة ويطعم الكلاب والقطط. تساعد أخت آدم جيرانها وتتطوع في الحديقة المجتمعية. تجمع أميرة الملابس وتعطيها للأشخاص الذين يحتاجون إليها.",
+  "vocabulary": [
+    {
+      "word": "clean",
+      "arabic": "ينظّف",
+      "symbol": "🧹",
+      "example": "clean the streets"
+    },
+    {
+      "word": "plant",
+      "arabic": "يزرع",
+      "symbol": "🌱",
+      "example": "plant trees"
+    },
+    {
+      "word": "collect",
+      "arabic": "يجمع",
+      "symbol": "♻️",
+      "example": "collect clothes"
+    },
+    {
+      "word": "help",
+      "arabic": "يساعد",
+      "symbol": "🤝",
+      "example": "help neighbors"
+    },
+    {
+      "word": "feed",
+      "arabic": "يطعم",
+      "symbol": "🐾",
+      "example": "feed animals"
+    },
+    {
+      "word": "volunteer",
+      "arabic": "يتطوّع",
+      "symbol": "🙋",
+      "example": "volunteer at a park"
+    },
+    {
+      "word": "trash",
+      "arabic": "قمامة",
+      "symbol": "🗑️",
+      "example": "pick up trash"
+    },
+    {
+      "word": "neighbors",
+      "arabic": "جيران",
+      "symbol": "🏡",
+      "example": "help neighbors"
+    },
+    {
+      "word": "community park",
+      "arabic": "حديقة مجتمعية",
+      "symbol": "🌳",
+      "example": "at the community park"
+    },
+    {
+      "word": "bottles",
+      "arabic": "زجاجات",
+      "symbol": "🧴",
+      "example": "collect bottles"
+    },
+    {
+      "word": "clothes",
+      "arabic": "ملابس",
+      "symbol": "👕",
+      "example": "donate clothes"
+    },
+    {
+      "word": "street",
+      "arabic": "شارع",
+      "symbol": "🚶",
+      "example": "in the street"
+    }
+  ],
+  "questions": [
+    {
+      "id": "r01",
+      "group": "reading",
+      "difficulty": 1,
+      "kind": "single",
+      "question": "What are Adam and Amira talking about?",
+      "choices": [
+        "How they help their community",
+        "Where to buy clothes",
+        "Which sports to play",
+        "How to travel to school"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The text says they talk about helping their community."
+    },
+    {
+      "id": "r02",
+      "group": "reading",
+      "difficulty": 1,
+      "kind": "single",
+      "question": "What does Adam clean with his friends?",
+      "choices": [
+        "The community park",
+        "Trash from the streets",
+        "Clothes for donation",
+        "Bottles inside a classroom"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Adam cleans trash from the streets with his friends."
+    },
+    {
+      "id": "r03",
+      "group": "reading",
+      "difficulty": 1,
+      "kind": "single",
+      "question": "Where does Adam plant trees?",
+      "choices": [
+        "In the streets",
+        "At his neighbors' homes",
+        "In the park",
+        "In the classroom"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The text says Adam plants trees in the park."
+    },
+    {
+      "id": "r04",
+      "group": "reading",
+      "difficulty": 2,
+      "kind": "single",
+      "question": "Who both helps neighbors and volunteers at the community park?",
+      "choices": [
+        "Amira",
+        "Adam's friends",
+        "Adam's sister",
+        "Adam"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Both actions are described for Adam's sister."
+    },
+    {
+      "id": "r05",
+      "group": "reading",
+      "difficulty": 2,
+      "kind": "multi",
+      "question": "Choose the TWO activities the passage says Adam does.",
+      "choices": [
+        "Collects clothes for people",
+        "Plants trees in the park",
+        "Volunteers with his sister",
+        "Feeds dogs and cats"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Adam plants trees and feeds dogs and cats. Amira collects clothes, and the volunteer is Adam's sister."
+    },
+    {
+      "id": "r06",
+      "group": "reading",
+      "difficulty": 2,
+      "kind": "single",
+      "question": "What does Amira do AFTER collecting clothes?",
+      "choices": [
+        "Plants them in the park",
+        "Gives them to people who need them",
+        "Cleans them from the streets",
+        "Uses them to feed animals"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Amira collects clothes and gives them to people who need them."
+    },
+    {
+      "id": "r07",
+      "group": "reading",
+      "difficulty": 3,
+      "kind": "single",
+      "question": "Which statement is supported by the reading text?",
+      "choices": [
+        "Adam volunteers at the community park",
+        "Amira feeds the dogs and cats",
+        "Adam's sister helps her neighbors",
+        "Amira plants trees with Adam"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The only statement directly supported is that Adam's sister helps her neighbors."
+    },
+    {
+      "id": "r08",
+      "group": "reading",
+      "difficulty": 3,
+      "kind": "multi",
+      "question": "Choose the TWO statements that match the text exactly.",
+      "choices": [
+        "Adam plants trees in the park",
+        "Amira cleans the streets with friends",
+        "Adam's sister volunteers at the community park",
+        "Adam collects clothes for families"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Planting trees is Adam's activity; volunteering at the community park is his sister's activity."
+    },
+    {
+      "id": "v01",
+      "group": "vocabulary",
+      "difficulty": 1,
+      "kind": "single",
+      "question": "Which word means «يزرع»?",
+      "choices": [
+        "collect",
+        "plant",
+        "feed",
+        "clean"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "plant = يزرع."
+    },
+    {
+      "id": "v02",
+      "group": "vocabulary",
+      "difficulty": 1,
+      "kind": "single",
+      "question": "Which word means «يطعم»?",
+      "choices": [
+        "help",
+        "volunteer",
+        "feed",
+        "collect"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "feed = يطعم."
+    },
+    {
+      "id": "v03",
+      "group": "vocabulary",
+      "difficulty": 1,
+      "kind": "single",
+      "question": "What does «neighbors» mean in Arabic?",
+      "choices": [
+        "الجيران",
+        "الزجاجات",
+        "الأشجار",
+        "الملابس"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "neighbors = جيران."
+    },
+    {
+      "id": "v04",
+      "group": "vocabulary",
+      "difficulty": 2,
+      "kind": "single",
+      "question": "Which word means «يتطوّع»?",
+      "choices": [
+        "volunteer",
+        "collect",
+        "plant",
+        "need"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "volunteer = يتطوّع."
+    },
+    {
+      "id": "v05",
+      "group": "vocabulary",
+      "difficulty": 2,
+      "kind": "single",
+      "question": "Choose the best meaning of «community park».",
+      "choices": [
+        "حديقة خاصة داخل المنزل",
+        "شارع في الحي",
+        "حديقة مجتمعية",
+        "حديقة للحيوانات فقط"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "community park = حديقة مجتمعية."
+    },
+    {
+      "id": "v06",
+      "group": "vocabulary",
+      "difficulty": 2,
+      "kind": "single",
+      "question": "Which English word matches «قمامة»?",
+      "choices": [
+        "trash",
+        "clothes",
+        "bottles",
+        "street"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "trash = قمامة."
+    },
+    {
+      "id": "v07",
+      "group": "vocabulary",
+      "difficulty": 3,
+      "kind": "multi",
+      "question": "Choose the TWO pairs with the correct Arabic meanings.",
+      "choices": [
+        "bottles — زجاجات",
+        "feed — يجمع",
+        "clothes — ملابس",
+        "plant — ينظّف"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "bottles means زجاجات and clothes means ملابس."
+    },
+    {
+      "id": "v08",
+      "group": "vocabulary",
+      "difficulty": 3,
+      "kind": "single",
+      "question": "Complete the meaning: 'Amira collects clothes' means ...",
+      "choices": [
+        "أميرة تنظّف الشوارع",
+        "أميرة توزّع الأشجار",
+        "أميرة تجمع الملابس",
+        "أميرة تطعم القطط"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "collect = يجمع; clothes = ملابس."
+    },
+    {
+      "id": "g01",
+      "group": "grammar",
+      "difficulty": 1,
+      "kind": "single",
+      "question": "What is the past form of 'need'?",
+      "choices": [
+        "need",
+        "needing",
+        "needed",
+        "needs"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "need → needed (regular verb), as shown on the page."
+    },
+    {
+      "id": "g02",
+      "group": "grammar",
+      "difficulty": 1,
+      "kind": "single",
+      "question": "What is the past form of 'give'?",
+      "choices": [
+        "gived",
+        "gave",
+        "giving",
+        "gives"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "give → gave is an irregular verb."
+    },
+    {
+      "id": "g03",
+      "group": "grammar",
+      "difficulty": 2,
+      "kind": "single",
+      "question": "What is the past form of 'feel'?",
+      "choices": [
+        "feels",
+        "feeling",
+        "feeled",
+        "felt"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "feel → felt is an irregular verb."
+    },
+    {
+      "id": "g04",
+      "group": "grammar",
+      "difficulty": 2,
+      "kind": "single",
+      "question": "What is the past form of 'volunteer'?",
+      "choices": [
+        "volunteered",
+        "volunteering",
+        "voluntold",
+        "volunteers"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "volunteer → volunteered is a regular verb."
+    },
+    {
+      "id": "g05",
+      "group": "grammar",
+      "difficulty": 2,
+      "kind": "single",
+      "question": "Which sentence correctly uses 'It's fun to + verb'?",
+      "choices": [
+        "It's fun to planting trees.",
+        "It's fun to plant trees.",
+        "It's fun to plants trees.",
+        "It's fun planted trees."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "After 'It's fun to', use the base form of the verb: plant."
+    },
+    {
+      "id": "g06",
+      "group": "grammar",
+      "difficulty": 3,
+      "kind": "multi",
+      "question": "Choose the TWO irregular past forms shown in the lesson.",
+      "choices": [
+        "need → needed",
+        "give → gave",
+        "volunteer → volunteered",
+        "feel → felt"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "The irregular verbs on the page are give → gave and feel → felt."
+    },
+    {
+      "id": "g07",
+      "group": "grammar",
+      "difficulty": 3,
+      "kind": "single",
+      "question": "What does the phrase 'helping hands' mean?",
+      "choices": [
+        "A type of plant",
+        "An instruction to clean hands",
+        "People who offer help",
+        "A pair of gloves"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "The phrase 'helping hands' refers to people who help others."
+    },
+    {
+      "id": "g08",
+      "group": "grammar",
+      "difficulty": 3,
+      "kind": "single",
+      "question": "Which phrase from the lesson expresses appreciation for someone's work?",
+      "choices": [
+        "It's fun to",
+        "do a great job",
+        "community park",
+        "trash - streets"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "'do a great job' expresses that someone did their work very well."
+    }
+  ],
+  "learning_tip": "فكّر في فعل صغير يمكنك أن تساعد به مجتمعك اليوم.",
+  "audio": {
+    "passage_en": {
+      "url": "./media/narration/passage_en.mp3",
+      "source": "local"
+    },
+    "passage_ar": {
+      "url": "./media/narration/passage_ar.mp3",
+      "source": "local"
+    },
+    "word_01_en": {
+      "url": "./media/narration/word_01_en.mp3",
+      "source": "local"
+    },
+    "example_01_en": {
+      "url": "./media/narration/example_01_en.mp3",
+      "source": "local"
+    },
+    "word_01_ar": {
+      "url": "./media/narration/word_01_ar.mp3",
+      "source": "local"
+    },
+    "word_02_en": {
+      "url": "./media/narration/word_02_en.mp3",
+      "source": "local"
+    },
+    "example_02_en": {
+      "url": "./media/narration/example_02_en.mp3",
+      "source": "local"
+    },
+    "word_02_ar": {
+      "url": "./media/narration/word_02_ar.mp3",
+      "source": "local"
+    },
+    "word_03_en": {
+      "url": "./media/narration/word_03_en.mp3",
+      "source": "local"
+    },
+    "example_03_en": {
+      "url": "./media/narration/example_03_en.mp3",
+      "source": "local"
+    },
+    "word_03_ar": {
+      "url": "./media/narration/word_03_ar.mp3",
+      "source": "local"
+    },
+    "word_04_en": {
+      "url": "./media/narration/word_04_en.mp3",
+      "source": "local"
+    },
+    "example_04_en": {
+      "url": "./media/narration/example_04_en.mp3",
+      "source": "local"
+    },
+    "word_04_ar": {
+      "url": "./media/narration/word_04_ar.mp3",
+      "source": "local"
+    },
+    "word_05_en": {
+      "url": "./media/narration/word_05_en.mp3",
+      "source": "local"
+    },
+    "example_05_en": {
+      "url": "./media/narration/example_05_en.mp3",
+      "source": "local"
+    },
+    "word_05_ar": {
+      "url": "./media/narration/word_05_ar.mp3",
+      "source": "local"
+    },
+    "word_06_en": {
+      "url": "./media/narration/word_06_en.mp3",
+      "source": "local"
+    },
+    "example_06_en": {
+      "url": "./media/narration/example_06_en.mp3",
+      "source": "local"
+    },
+    "word_06_ar": {
+      "url": "./media/narration/word_06_ar.mp3",
+      "source": "local"
+    },
+    "word_07_en": {
+      "url": "./media/narration/word_07_en.mp3",
+      "source": "local"
+    },
+    "example_07_en": {
+      "url": "./media/narration/example_07_en.mp3",
+      "source": "local"
+    },
+    "word_07_ar": {
+      "url": "./media/narration/word_07_ar.mp3",
+      "source": "local"
+    },
+    "word_08_en": {
+      "url": "./media/narration/word_08_en.mp3",
+      "source": "local"
+    },
+    "example_08_en": {
+      "url": "./media/narration/example_08_en.mp3",
+      "source": "local"
+    },
+    "word_08_ar": {
+      "url": "./media/narration/word_08_ar.mp3",
+      "source": "local"
+    },
+    "word_09_en": {
+      "url": "./media/narration/word_09_en.mp3",
+      "source": "local"
+    },
+    "example_09_en": {
+      "url": "./media/narration/example_09_en.mp3",
+      "source": "local"
+    },
+    "word_09_ar": {
+      "url": "./media/narration/word_09_ar.mp3",
+      "source": "local"
+    },
+    "word_10_en": {
+      "url": "./media/narration/word_10_en.mp3",
+      "source": "local"
+    },
+    "example_10_en": {
+      "url": "./media/narration/example_10_en.mp3",
+      "source": "local"
+    },
+    "word_10_ar": {
+      "url": "./media/narration/word_10_ar.mp3",
+      "source": "local"
+    },
+    "word_11_en": {
+      "url": "./media/narration/word_11_en.mp3",
+      "source": "local"
+    },
+    "example_11_en": {
+      "url": "./media/narration/example_11_en.mp3",
+      "source": "local"
+    },
+    "word_11_ar": {
+      "url": "./media/narration/word_11_ar.mp3",
+      "source": "local"
+    },
+    "word_12_en": {
+      "url": "./media/narration/word_12_en.mp3",
+      "source": "local"
+    },
+    "example_12_en": {
+      "url": "./media/narration/example_12_en.mp3",
+      "source": "local"
+    },
+    "word_12_ar": {
+      "url": "./media/narration/word_12_ar.mp3",
+      "source": "local"
+    }
+  },
+  "subtitle": "شاهد الفيديو، تعلّم الكلمات، واختبر فهمك بخطوات بسيطة وممتعة.",
+  "poster_url": "./assets/poster.jpg",
+  "video_url": "./media/lesson.mp4"
+}

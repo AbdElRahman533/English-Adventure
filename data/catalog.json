@@ -1,0 +1,15 @@
+{
+  "collections": [],
+  "lessons": [
+    {
+      "slug": "helping-the-community",
+      "title": "Helping the Community",
+      "description": "شاهد الفيديو، تعلّم الكلمات، واختبر فهمك بخطوات بسيطة وممتعة.",
+      "collection_id": null,
+      "age_range": "7–12",
+      "vocabulary_count": 12,
+      "question_count": 24,
+      "poster_url": "./assets/storybook-community.webp"
+    }
+  ]
+}

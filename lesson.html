@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff1da">
+  <meta name="description" content="شاهد فيديو Helping the Community، تعلّم مفردات الإنجليزية، ثم جرّب أسئلة فهم ومفردات وقواعد.">
+  <title>Helping the Community | تعلّم الإنجليزية</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg"><link rel="stylesheet" href="./assets/styles.css"><link rel="stylesheet" href="./assets/hub.css"><link rel="stylesheet" href="./assets/storybook-base.css"><link rel="stylesheet" href="./assets/storybook-lesson.css">
+  <script src="./assets/app.js" defer></script>
+<script>window.__STATIC_PREVIEW__ = true;</script>
+</head>
+<body class="storybook-app storybook-lesson">
+  <a class="skip-link" href="#mainContent">تخطّى إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">📖</span>
+        <span class="brand-copy"><strong dir="ltr">English <span>Adventure</span></strong><small>مكتبة المغامرات</small></span>
+      </a>
+      <nav class="header-nav" aria-label="التنقل الرئيسي">
+        <a href="#watch"><span aria-hidden="true">🎬</span> الفيديو</a><a href="#reading"><span aria-hidden="true">📖</span> القراءة</a><a href="#words"><span aria-hidden="true">🎧</span> الكلمات</a><a href="#quiz"><span aria-hidden="true">🧩</span> الأسئلة</a>
+      </nav>
+      <a class="admin-link" href="./index.html#library"><span aria-hidden="true">📚</span> مكتبة الدروس</a>
+    </div>
+  </header>
+  <main id="mainContent"><div class="container lesson-breadcrumb"><a href="./index.html">📚 المكتبة</a><span aria-hidden="true">‹</span><span id="breadcrumbTitle">الدرس الحالي</span></div>
+    <section class="intro container lesson-intro" id="top">
+      <div class="intro-copy">
+        <span class="eyebrow">📚 STORYBOOK CLASSROOM <span class="eyebrow-separator">/</span> EN & AR</span>
+        <p class="intro-kicker">✨ حكاية جديدة، ومعلومة جديدة!</p>
+        <h1 id="siteTitle" dir="auto">Helping the Community</h1>
+        <p class="intro-description" id="siteSubtitle">شاهد الفيديو، تعلّم الكلمات، واختبر فهمك بخطوات بسيطة وممتعة.</p>
+        <div class="intro-actions"><a class="btn btn-primary" href="#watch"><span>▶</span> شاهد الدرس</a><a class="btn btn-outline" href="#quiz">ابدأ الأسئلة <span>↙</span></a></div>
+        <div class="mini-highlights"><span>🎬 فيديو</span><span>📖 قراءة وترجمة</span><span>🎧 نطق واضح</span><span>🧩 أسئلة</span></div>
+      </div>
+      <div class="intro-visual lesson-visual" aria-hidden="true">
+        <div class="visual-circle circle-one"></div><div class="visual-circle circle-two"></div>
+        <div class="hero-illustration"><span>🌳</span><span>🤝</span><span>🌻</span></div>
+        <div class="floating-note note-top">Together we can!</div>
+        <div class="floating-note note-bottom">Every little help matters ✨</div>
+      </div>
+    </section>
+
+    <section class="container section" id="watch">
+      <div class="section-heading"><div><span class="section-kicker">01 / Watch & Listen</span><h2>شوف الفيديو وتعلّم <span class="wavy-underline">🎥</span></h2><p>تقدر توقف وتشغّل، ترجع 10 ثواني، تقدّم 10 ثواني، وتتحكم في الصوت وسرعة الفيديو.</p></div><span class="number-sticker">01</span></div>
+      <div class="watch-layout">
+        <div class="video-card">
+          <div class="video-title-bar"><span>🎬 درس الفيديو</span><strong id="playerLessonTitle" dir="auto">Helping the Community</strong></div>
+          <div class="video-frame" id="videoFrame">
+            <video id="lessonVideo" controls playsinline preload="metadata" poster="./assets/poster.jpg" aria-label="فيديو درس Helping the Community">
+              <source src="./media/lesson.mp4" type="video/mp4">
+              المتصفح لا يدعم تشغيل الفيديو.
+            </video>
+            <button id="bigPlay" class="big-play" type="button" aria-label="تشغيل الفيديو">▶</button>
+          </div>
+          <div class="player-controls" id="playerControls">
+            <div class="timeline-row"><input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="شريط تقدم الفيديو"><span class="timecode" id="timeCode" dir="ltr">0:00 / 0:00</span></div>
+            <div class="player-buttons">
+              <div class="control-group"><button id="togglePlay" class="control-button play-control" type="button" aria-label="تشغيل أو إيقاف مؤقت">▶</button><button id="rewind" class="control-button" type="button" aria-label="الرجوع عشر ثوان">↶ <small>10</small></button><button id="forward" class="control-button" type="button" aria-label="التقديم عشر ثوان">↷ <small>10</small></button></div>
+              <div class="control-group volume-group"><button id="toggleMute" class="control-button" type="button" aria-label="كتم أو تشغيل الصوت">🔊</button><input id="volume" type="range" min="0" max="100" value="100" step="1" aria-label="مستوى الصوت"><label class="speed-label" for="speed">السرعة</label><select id="speed" aria-label="سرعة تشغيل الفيديو"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select><button id="fullScreen" class="control-button" type="button" aria-label="ملء الشاشة">⛶</button></div>
+            </div>
+          </div>
+        </div>
+        <aside class="learning-aside story-progress-aside" aria-labelledby="progressTitle">
+          <span class="story-progress-emoji" aria-hidden="true">🌟</span>
+          <h3 id="progressTitle">رحلتك داخل الدرس</h3>
+          <p>كل خطوة بتقربك من فهم الحكاية. تقدر تعيد أي خطوة وقت ما تحب.</p>
+          <div class="story-progress-count"><strong id="lessonProgressValue" aria-live="polite">0 من 4 خطوات</strong><span id="lessonProgressPercent" aria-hidden="true">0%</span></div>
+          <div class="story-progress-track" aria-label="تقدم أنشطة الدرس"><div id="lessonProgressBar"></div></div>
+          <ol class="story-progress-list">
+            <li data-lesson-step="watch"><a href="#watch"><span class="activity-icon">🎥</span><span>شاهد الفيديو<small>Watch & Listen</small></span><span class="activity-check" aria-hidden="true">○</span></a></li>
+            <li data-lesson-step="reading"><a href="#reading"><span class="activity-icon">📖</span><span>اقرأ واستمع<small>Reading Time</small></span><span class="activity-check" aria-hidden="true">○</span></a></li>
+            <li data-lesson-step="words"><a href="#words"><span class="activity-icon">🔊</span><span>جرّب الكلمات<small>New Words</small></span><span class="activity-check" aria-hidden="true">○</span></a></li>
+            <li data-lesson-step="quiz"><a href="#quiz"><span class="activity-icon">🧩</span><span>حل تحديًا<small>Practice</small></span><span class="activity-check" aria-hidden="true">○</span></a></li>
+          </ol>
+          <p class="story-progress-tip">💛 مش لازم تخلص الدرس في مرة واحدة.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="container section" id="reading">
+      <div class="section-heading"><div><span class="section-kicker">02 / Read Together</span><h2>قطعة القراءة <span class="wavy-underline">📗</span></h2><p>نص مستمد من مرجع الدرس ويحتاج مراجعة المعلم؛ استمع للتسجيلات المتاحة بالعربي والإنجليزي.</p></div><span class="number-sticker yellow">02</span></div>
+      <div class="reading-card"><div class="reading-header"><div><span class="book-tag">READING TIME</span><h3 id="readingTitle">Helping the Community</h3></div><div class="reading-actions" role="group" aria-label="استماع للقطعة"><button type="button" id="readEnglish" class="btn btn-small btn-outline">▶ English Story</button><button type="button" id="readArabic" class="btn btn-small btn-outline">▶ المعنى بالعربي</button></div></div>
+      <div class="narration-console" aria-label="مشغل التسجيلات الصوتية الاحترافية">
+        <div class="narration-top"><div class="narration-badge">🎙️ <strong>Read with expression</strong><small>صوت واضح • تسجيل مسبق • بدون نطق روبوتي</small></div><p id="audioStatus" class="audio-status" role="status" aria-live="polite">جاري فحص التسجيلات الصوتية...</p></div>
+        <div class="narration-controls"><button id="pauseNarration" class="audio-transport" type="button" aria-label="تشغيل أو إيقاف مؤقت للصوت">▶</button><button id="stopSpeech" class="audio-transport" type="button" aria-label="إيقاف التسجيل">■</button><input id="audioSeek" type="range" min="0" max="100" step="0.1" value="0" aria-label="الانتقال داخل التسجيل الصوتي"><span id="audioClock" dir="ltr">0:00 / 0:00</span><label class="audio-speed-label" for="audioSpeed">السرعة</label><select id="audioSpeed" aria-label="سرعة الصوت"><option value="0.8">0.8×</option><option value="0.9" selected>0.9×</option><option value="1">1×</option><option value="1.1">1.1×</option></select></div>
+      </div>
+      <p class="english-paragraph" id="readingEnglish" lang="en" dir="ltr"></p><button class="meaning-toggle" id="toggleMeaning" type="button" aria-expanded="false">إخفاء المعنى بالعربي <span aria-hidden="true">⌄</span></button><p class="arabic-meaning" id="readingArabic" lang="ar" dir="rtl"></p></div>
+    </section>
+
+    <section class="container section" id="words">
+      <div class="section-heading"><div><span class="section-kicker">03 / New Words</span><h2>كلمات جديدة <span class="wavy-underline">🌼</span></h2><p>اسمع الكلمة الإنجليزية، ثم مثال استخدامها، ومعناها بالعربي — من تسجيلات واضحة يضيفها المعلم.</p></div><span class="number-sticker mint">03</span></div>
+      <div class="word-grid" id="wordGrid" aria-live="polite"></div>
+      <div class="tip-banner"><span aria-hidden="true">🌟</span><p><strong>معلومة الدرس:</strong> <span id="learningTip">المهم إنك تفهم وتجرّب، مش تحفظ الإجابة بس.</span></p></div>
+    </section>
+
+    <section class="container section quiz-section" id="quiz">
+      <div class="section-heading"><div><span class="section-kicker">04 / Challenge Time</span><h2>جاهز تتحدى نفسك؟ <span class="wavy-underline">🧠</span></h2><p>أسئلة مبنية على مرجع الدرس؛ فهم القراءة والمفردات والقواعد، ومن غير مؤقت أو خصم نقاط.</p></div><span class="number-sticker pink">04</span></div>
+      <div class="quiz-shell">
+        <div class="quiz-top"><div class="quiz-pills" id="quizPills" role="group" aria-label="اختيار نوع الأسئلة"><button type="button" data-group="reading" class="quiz-pill active">📖 فهم القطعة</button><button type="button" data-group="vocabulary" class="quiz-pill">📝 المفردات</button><button type="button" data-group="grammar" class="quiz-pill">✨ القواعد</button></div><button id="resetQuiz" class="reset-link" type="button">↻ ابدأ من جديد</button></div>
+        <div class="quiz-body" id="quizBody" aria-live="polite"><p>جار تحميل الأسئلة...</p></div>
+        <div class="quiz-bottom"><span id="quizProgressText">السؤال 1</span><div class="quiz-progress-track"><div id="quizProgressFill"></div></div><span id="quizScoreText">0 نقاط</span></div>
+      </div>
+    </section>
+    <section class="container closing-card"><div class="closing-emoji">🌍</div><div><h2>كل درس خطوة جديدة!</h2><p>ارجع للقطعة والكلمات لو محتاج تراجع معلومة، وجرب درسًا تانيًا من المكتبة.</p></div><a class="btn btn-primary" href="./index.html">← كل الدروس</a></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span><strong>English Adventure</strong> · Learn & Explore</span><span>تعلم بلطف، وفكّر بحرية ✨</span></div></footer>
+</body>
+</html>
